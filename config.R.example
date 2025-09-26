@@ -1,0 +1,12 @@
+# Configuration file for document converter
+# Copy this file to config.R and set your personal paths
+# config.R is git-ignored to keep your paths private
+
+# Your source folder containing journal files and subfolders
+CONFIG_FOLDER_PATH <- "path/to/your/journal/folders"
+
+# Output file name and location
+CONFIG_OUTPUT_FILE <- "my_journal_combined.txt"
+
+# Optional: Set working directory if needed
+# setwd("your/preferred/working/directory")
